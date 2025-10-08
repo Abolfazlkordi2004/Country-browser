@@ -18,7 +18,7 @@ export default function RegionFilter({ value, onChange }: RegionFilterProps) {
   return (
     <Select value={value} onValueChange={onChange}>
       <SelectTrigger className="w-full md:w-48 shadow-sm">
-        <SelectValue placeholder="انتخاب قاره" />
+        <SelectValue placeholder="Filter Country" />
       </SelectTrigger>
       <SelectContent>
         {regions.map((region) => (

@@ -3,7 +3,7 @@ export async function fetchAllCountries() {
     "https://restcountries.com/v3.1/all?fields=name,flags,region,capital,cca3,subregion,population",
     {
       method: "GET",
-      cache: "no-store", // جلوگیری از کش اشتباه در SSR
+      cache: "no-store",
       headers: {
         Accept: "application/json",
       },
