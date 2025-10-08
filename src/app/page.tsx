@@ -28,20 +28,14 @@ export default function HomePage() {
   );
 
   return (
-    <div className="container mx-auto px-4 py-8">
-      <Header/>
-      {/* SearchBar وسط صفحه */}
-      <div className="flex justify-center mb-4">
-        <SearchBar value={search} onChange={setSearch}/>
+    <div className="w-full container mx-auto px-4 py-8">
+      <Header region={region} setRegion={setRegion} />
+      {/* SearchBar */}
+      <div className="flex justify-center my-8">
+        <SearchBar value={search} onChange={setSearch} />
       </div>
-
-      {/* عنوان */}
-      <h2 className="text-center text-blue-600 dark:text-blue-400 font-semibold mb-6">
-        Popular Destinations
-      </h2>
-
       {/* Grid 3 ستونه */}
-      <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
+      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
         {filtered?.map((country) => (
           <CountryCard key={country.cca3} country={country} />
         ))}

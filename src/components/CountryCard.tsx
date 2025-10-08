@@ -1,5 +1,6 @@
 "use client";
 import { Country } from "@/types/country";
+import { ArrowBigRight, ArrowRight, Flashlight } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
 
@@ -7,25 +8,36 @@ export default function CountryCard({ country }: { country: Country }) {
   return (
     <Link
       href={`/country/${country.cca3}`}
-      className="flex items-center justify-between p-4 border-b hover:bg-gray-50 dark:hover:bg-gray-700 transition-colors rounded-md"
+      className="flex items-center justify-between p-6 bg-white dark:bg-gray-900 border border-gray-200 dark:border-gray-700 shadow-sm hover:shadow-md transition-all duration-300 rounded-xl hover:scale-105"
     >
-      {/* Flag + Name */}
-      <div className="flex items-center gap-4">
-        <div className="w-10 h-7 relative flex-shrink-0">
+      {/* پرچم + اطلاعات کشور */}
+      <div className="flex items-center gap-5">
+        {/* پرچم */}
+        <div className="relative w-16 h-10 flex-shrink-0">
           <Image
             src={country.flags.svg}
             alt={country.name.common}
             fill
-            className="object-cover rounded-sm"
+            className="object-cover rounded-md shadow-sm"
           />
         </div>
-        <span className="text-gray-800 dark:text-gray-100 font-medium">
-          {country.name.common}
-        </span>
-      </div>
 
-      {/* Arrow */}
-      <span className="text-blue-600 dark:text-blue-400 font-bold">&rarr;</span>
+        {/* اطلاعات */}
+        <div>
+          <h3 className="text-gray-900 dark:text-gray-100 font-semibold text-lg">
+            {country.name.common}
+          </h3>
+          <div className="text-sm text-gray-600 dark:text-gray-400 mt-1">
+            <p>
+              <strong>Region:</strong> {country.region}
+            </p>
+            <p>
+              <strong>Capital:</strong> {country.capital?.[0] || "-"}
+            </p>
+          </div>
+        </div>
+      </div>
+      <ArrowRight size={20}/>
     </Link>
   );
 }
