@@ -4,10 +4,10 @@ import { useQuery } from "@tanstack/react-query";
 import { fetchAllCountries } from "@/lib/api";
 import { Country } from "@/types/country";
 import CountryCard from "@/components/CountryCard";
-import Header from "@/components/Header";
 import SearchBar from "@/components/SearchBar";
-import Error from "@/components/Error";
+import Header from "@/components/Header";
 import Loading from "@/components/Loader";
+import Error from "@/components/Error";
 
 export default function HomePage() {
   const { data, isLoading, isError, error } = useQuery<Country[]>({
@@ -28,23 +28,24 @@ export default function HomePage() {
   );
 
   return (
-    <>
-      <Header region={region} setRegion={setRegion} />
+    <div className="container mx-auto px-4 py-8">
+      <Header/>
+      {/* SearchBar وسط صفحه */}
+      <div className="flex justify-center mb-4">
+        <SearchBar value={search} onChange={setSearch}/>
+      </div>
 
-      <main className="container mx-auto px-4 py-8">
-        <div className="flex justify-center mb-8">
-          <SearchBar
-            value={search}
-            onChange={setSearch}
-          />
-        </div>
+      {/* عنوان */}
+      <h2 className="text-center text-blue-600 dark:text-blue-400 font-semibold mb-6">
+        Popular Destinations
+      </h2>
 
-        <div className="grid gap-6 grid-cols-1 sm:grid-cols-2 md:grid-cols-3">
-          {filtered?.map((country) => (
-            <CountryCard key={country.cca3} country={country} />
-          ))}
-        </div>
-      </main>
-    </>
+      {/* Grid 3 ستونه */}
+      <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
+        {filtered?.map((country) => (
+          <CountryCard key={country.cca3} country={country} />
+        ))}
+      </div>
+    </div>
   );
 }
