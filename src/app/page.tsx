@@ -28,14 +28,14 @@ export default function HomePage() {
   );
 
   return (
-    <div className="w-full container mx-auto px-4 py-8">
+    <div className="w-full">
       <Header region={region} setRegion={setRegion} />
-      {/* SearchBar */}
-      <div className="flex justify-center my-8">
+
+      <div className="flex justify-center my-12">
         <SearchBar value={search} onChange={setSearch} />
       </div>
-      {/* Grid 3 ستونه */}
-      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+
+      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 px-12 pb-8 gap-6">
         {filtered?.map((country) => (
           <CountryCard key={country.cca3} country={country} />
         ))}
