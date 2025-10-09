@@ -9,7 +9,7 @@ interface SearchBarProps {
 
 export default function SearchBar({ value, onChange }: SearchBarProps) {
   return (
-    <div className="relative w-full max-w-xl">
+    <div className="relative w-full max-w-xl mx-10 md:mx-0">
       <FiSearch
         className="absolute left-3 top-1/2 -translate-y-1/2 text-gray-500 cursor-pointer"
         size={18}

@@ -24,12 +24,12 @@ export default function CountryDetail() {
 
   return (
     <div className="container mx-auto px-4 py-10 flex flex-col items-center">
-      <div className="relative w-full max-w-3xl h-64 md:h-80 rounded-xl overflow-hidden shadow-lg">
+      <div className="relative w-full h-64 md:h-80 overflow-hidden flex items-center justify-center bg-transparent">
         <Image
           src={country.flags.svg}
           alt={country.name.common}
           fill
-          className="object-cover"
+          className="object-contain bg-transparent rounded-2xl"
           priority
         />
       </div>
