@@ -6,7 +6,7 @@ It connects to the **REST Countries API** to display real-time data such as flag
 ---
 
 ## 🚀 Live Demo  
-👉 [world-of-country.vercel.app](https://world-of-country.vercel.app)
+👉 [world-of-country.vercel.app](https://world-country-browser.vercel.app)
 
 ---
 
