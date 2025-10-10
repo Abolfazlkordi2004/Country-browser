@@ -1,36 +1,44 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🌍 World of Country
 
-## Getting Started
+**World of Country** is a modern web app built with **Next.js 15**, designed to help users explore, search, and learn more about countries around the world.  
+It connects to the **REST Countries API** to display real-time data such as flags, regions, capitals, populations, and more.
 
-First, run the development server:
+---
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## 🚀 Live Demo  
+👉 [world-of-country.vercel.app](https://world-of-country.vercel.app)
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+---
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 🧩 Features  
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+✅ Browse and discover all countries around the world  
+🔍 Search countries by name  
+🌍 Filter countries by region  
+🏙️ View detailed country information (flag, population, region, capital, subregion, etc.)  
+🌓 Light/Dark mode toggle  
+📱 Fully responsive design (mobile & desktop)  
+⚡ Built with modern Next.js features (App Router, Client Components, React Query for fetching)
 
-## Learn More
+---
 
-To learn more about Next.js, take a look at the following resources:
+## 🛠️ Tech Stack  
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+| Category | Technology |
+|-----------|-------------|
+| Framework | **Next.js 15** |
+| Language | **TypeScript / JavaScript (React)** |
+| Styling | **Tailwind CSS** |
+| UI Library | **shadcn/ui** |
+| State Management | **React Query (@tanstack/react-query)** |
+| API | **REST Countries API** |
+| Deployment | **Vercel** |
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+---
 
-## Deploy on Vercel
+## 🧱 Run project
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+- npm install
+- npm run dev
+- localhost:3000
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
