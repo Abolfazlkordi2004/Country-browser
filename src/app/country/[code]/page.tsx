@@ -12,6 +12,7 @@ export default function CountryDetail() {
   const { code } = useParams();
   const router = useRouter();
 
+  // use Tanstack Query for fetch data form Api
   const { data, isLoading, isError, error } = useQuery<Country[]>({
     queryKey: ["country", code],
     queryFn: () => fetchCountryByCode(code as string),
@@ -24,6 +25,7 @@ export default function CountryDetail() {
 
   return (
     <div className="container mx-auto px-4 py-10 flex flex-col items-center">
+      {/* flag */}
       <div className="relative w-full h-64 md:h-80 overflow-hidden flex items-center justify-center bg-transparent">
         <Image
           src={country.flags.svg}
@@ -33,7 +35,7 @@ export default function CountryDetail() {
           priority
         />
       </div>
-
+      {/* info of country*/}
       <div className="mt-8 max-w-2xl w-full text-center space-y-3">
         <h1 className="text-3xl font-extrabold text-gray-900 dark:text-gray-100 mb-3">
           {country.name.common}

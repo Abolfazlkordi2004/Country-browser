@@ -12,6 +12,8 @@ interface RegionFilterProps {
   onChange: (value: string) => void;
 }
 
+// Filter of Region 
+
 const regions = ["Africa", "Americas", "Asia", "Europe", "Oceania"];
 
 export default function RegionFilter({ value, onChange }: RegionFilterProps) {

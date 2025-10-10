@@ -7,6 +7,8 @@ interface ErrorProps {
   message?: string;
 }
 
+// Error message
+
 export default function Error({ message }: ErrorProps) {
   return (
     <div className="flex justify-center items-center py-20 px-4">

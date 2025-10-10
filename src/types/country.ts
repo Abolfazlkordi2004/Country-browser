@@ -1,3 +1,5 @@
+// type country
+
 export interface Country {
   cca3: string;
   name: {

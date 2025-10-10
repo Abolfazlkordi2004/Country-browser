@@ -7,6 +7,8 @@ interface SearchBarProps {
   onChange: (value: string) => void;
 }
 
+// SearchBar for search country in real-time
+
 export default function SearchBar({ value, onChange }: SearchBarProps) {
   return (
     <div className="relative w-full max-w-xl mx-10 md:mx-0">

@@ -9,6 +9,8 @@ interface HeaderProps {
   setRegion: (value: string) => void;
 }
 
+//Header of Home page
+
 export default function Header({ region, setRegion }: HeaderProps) {
   return (
     <header className="w-full bg-background shadow-md py-4 px-4 sm:px-6 md:px-8 flex flex-col md:flex-row items-center justify-between gap-4 md:gap-0 sticky top-0 z-50">

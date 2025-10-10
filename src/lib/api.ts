@@ -1,5 +1,7 @@
 import { ApiCountryBrowser, ApiCountryBrowserByCode } from "@/constant/Api";
 
+// fetch country code for 
+
 export async function fetchAllCountries() {
   const res = await fetch(ApiCountryBrowser, {
     method: "GET",
@@ -16,6 +18,8 @@ export async function fetchAllCountries() {
 
   return res.json();
 }
+
+// fetch country by code 
 
 export async function fetchCountryByCode(code: string) {
   const res = await fetch(`${ApiCountryBrowserByCode}/alpha/${code}`);
