@@ -9,6 +9,8 @@ import Header from "@/components/Header";
 import Loading from "@/components/Loader";
 import Error from "@/components/Error";
 
+// Home page
+
 export default function HomePage() {
   const { data, isLoading, isError, error } = useQuery<Country[]>({
     queryKey: ["countries"],
