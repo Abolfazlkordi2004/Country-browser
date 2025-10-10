@@ -1,5 +1,5 @@
 "use client";
-import { useQuery } from "@tanstack/react-query";
+
 import { fetchCountryByCode } from "@/lib/api";
 import { Country } from "@/types/country";
 import { useParams, useRouter } from "next/navigation";
@@ -7,6 +7,7 @@ import Image from "next/image";
 import Error from "@/components/Error";
 import Loading from "@/components/Loader";
 import { Button } from "@/components/ui/button";
+import { useQuery } from "@tanstack/react-query";
 
 export default function CountryDetail() {
   const { code } = useParams();
